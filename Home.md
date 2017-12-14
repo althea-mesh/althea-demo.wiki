@@ -15,3 +15,7 @@ Welcome to the althea-demo wiki!
 
 ### Supplies needed
 * soldering iron
+
+## Software
+* raspbian
+* clone this repo
