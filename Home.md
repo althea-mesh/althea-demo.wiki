@@ -6,12 +6,12 @@ Welcome to the althea-demo wiki!
 
 ## Hardware 
 
-###Parts list 
+### Parts list 
 * raspberry pi
 * memory card
 * Adafruit's [Standard LCD 16x2 + extras - white on blue](https://www.adafruit.com/product/181) kit
 * battery
 * case (optional, acrylic cut at Noisebridge and taped together)
 
-###Supplies
+### Supplies needed
 * soldering iron
